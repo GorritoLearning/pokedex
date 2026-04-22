@@ -43,6 +43,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "25f027ec-d79f-46af-9971-945728d4dfca"
+      }
+    },
+    "owner": "gorritolearning"
   }
 }
